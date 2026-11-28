@@ -15,7 +15,7 @@ export const siteConfig = {
     hours: "Senin - Jumat: 07:30 - 16:30 WIB (Sabtu & Minggu: Libur)",
   },
   socials: {
-    linkedin: "https://linkedin.com/company/bahari-tech-solution",
+    linkedin: "https://www.linkedin.com/in/bahari-tech-solution-402408448",
     instagram: "https://www.instagram.com/baharitechsolution/",
     github: "https://github.com/baharitechsolution",
     facebook: "https://www.facebook.com/profile.php?id=61596202285382",
