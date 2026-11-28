@@ -35,6 +35,21 @@ const nextConfig: NextConfig = {
   reactStrictMode: true,
   cacheComponents: true,
   partialPrefetching: true,
+  async redirects() {
+    return [
+      {
+        source: "/:path*",
+        has: [
+          {
+            type: "host",
+            value: "company-profile-eight-omega.vercel.app",
+          },
+        ],
+        destination: "https://www.baharitechsolution.my.id/:path*",
+        permanent: true,
+      },
+    ];
+  },
   async headers() {
     return [
       {
