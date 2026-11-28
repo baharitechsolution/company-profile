@@ -10,7 +10,7 @@ export const siteConfig = {
     email: "baharitechsolution@gmail.com",
     phone: "+62 822-2019-0948",
     whatsapp: "6282220190948",
-    address: "Jalan Tanjung No. 1, Desa Tanjungharja, Kec. Kramat, Kabupaten Tegal, Jawa Tengah 52181",
+    address: "Jl. Tj. 1, Kepel, Tanjungharja, Kec. Kramat, Kabupaten Tegal, Jawa Tengah 52181",
     mapsUrl: "https://share.google/Aqgj8YwWZtuBCeQzI",
     hours: "Senin - Jumat: 07:30 - 16:30 WIB (Sabtu & Minggu: Libur)",
   },

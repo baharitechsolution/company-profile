@@ -30,8 +30,8 @@ export function JsonLd() {
         },
         geo: {
           "@type": "GeoCoordinates",
-          latitude: -6.8624,
-          longitude: 109.1865,
+          latitude: -6.901727,
+          longitude: 109.224334,
         },
         hasMap: siteConfig.contact.mapsUrl,
         areaServed: [
