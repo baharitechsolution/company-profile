@@ -28,6 +28,9 @@ const securityHeaders = [
 ];
 
 const nextConfig: NextConfig = {
+  experimental: {
+    agentUpgrade: "security",
+  },
   poweredByHeader: false, // Menyembunyikan identitas server dari scanner hacker
   reactStrictMode: true,
   cacheComponents: true,
