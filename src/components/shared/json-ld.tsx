@@ -33,6 +33,7 @@ export function JsonLd() {
           latitude: -6.8624,
           longitude: 109.1865,
         },
+        hasMap: siteConfig.contact.mapsUrl,
         areaServed: [
           { "@type": "Country", name: "Indonesia" },
           // Wilayah Asal & Basis Maritim

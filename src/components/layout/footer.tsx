@@ -289,7 +289,18 @@ export function Footer() {
             <div className="space-y-2.5 text-xs text-slate-300">
               <div className="flex items-start gap-2">
                 <MapPin className="h-3.5 w-3.5 text-[#0EB8D8] shrink-0 mt-0.5" />
-                <span className="leading-snug">{siteConfig.contact.address}</span>
+                <a
+                  href={siteConfig.contact.mapsUrl}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="leading-snug hover:text-white transition-colors group"
+                  title="Buka Lokasi Kantor di Google Maps"
+                >
+                  <span className="group-hover:underline">{siteConfig.contact.address}</span>
+                  <span className="block text-[11px] text-[#0EB8D8] mt-0.5 font-medium">
+                    Buka Google Maps &rarr;
+                  </span>
+                </a>
               </div>
               <div className="flex items-center gap-2">
                 <Clock className="h-3.5 w-3.5 text-[#0EB8D8] shrink-0" />

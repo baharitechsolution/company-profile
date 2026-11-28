@@ -11,7 +11,7 @@ export const siteConfig = {
     phone: "+62 822-2019-0948",
     whatsapp: "6282220190948",
     address: "Jalan Tanjung No. 1, Desa Tanjungharja, Kec. Kramat, Kabupaten Tegal, Jawa Tengah 52181",
-    mapsUrl: "https://maps.google.com",
+    mapsUrl: "https://share.google/Aqgj8YwWZtuBCeQzI",
     hours: "Senin - Jumat: 07:30 - 16:30 WIB (Sabtu & Minggu: Libur)",
   },
   socials: {

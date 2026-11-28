@@ -119,9 +119,18 @@ export default async function HelpAndContactPage() {
                     <span className="block text-xs font-bold text-slate-400 mb-0.5">
                       Alamat Kantor
                     </span>
-                    <span className="text-xs sm:text-sm font-semibold text-slate-800 leading-relaxed">
-                      {siteConfig.contact.address}
-                    </span>
+                    <a
+                      href={siteConfig.contact.mapsUrl}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className="group block text-xs sm:text-sm font-semibold text-slate-800 leading-relaxed hover:text-[#1482C2] transition-colors"
+                      title="Buka Petunjuk Arah di Google Maps"
+                    >
+                      <span className="group-hover:underline">{siteConfig.contact.address}</span>
+                      <span className="block text-xs text-[#1482C2] font-semibold mt-1">
+                        Petunjuk Arah Google Maps &rarr;
+                      </span>
+                    </a>
                   </div>
                 </div>
 
